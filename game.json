@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "template": "voxel",
+  "title": "刚醒来的丛林小路",
+  "style": "色彩饱满、略带风格化的热带雨林：明亮天空、奶油色树干、巨大的蕉叶和棕榈、沙土小路、斑驳天光。光滑网格，不是体素，也不是黑白水墨。",
+  "runtime": ["three"],
+  "orientation": "landscape",
+  "slots": {
+    "monkey": { "file": "assets/monkey.svg", "label": "猴子", "size": [256, 256], "transparent": true },
+    "bird": { "file": "assets/bird.svg", "label": "长喙鸟", "size": [256, 256], "transparent": true },
+    "tortoise": { "file": "assets/tortoise.svg", "label": "陆龟", "size": [256, 256], "transparent": true },
+    "hopper": { "file": "assets/hopper.svg", "label": "大蝗虫", "size": [256, 256], "transparent": true },
+    "striped": { "file": "assets/striped.svg", "label": "条纹小兽", "size": [256, 256], "transparent": true },
+    "rodent": { "file": "assets/rodent.svg", "label": "斑纹鼠", "size": [256, 256], "transparent": true }
+  },
+  "rules": {
+    "look": "smooth-stylized",
+    "walkSpeed": 2.35,
+    "runSpeed": 4.85,
+    "eyeHeight": 1.64,
+    "lieHeight": 0.46,
+    "liePitch": 1.12,
+    "fov": 60,
+    "rise": 1.65,
+    "pathLength": 28,
+    "logZ": 22.6,
+    "logReach": 2.25,
+    "offPath": 5.5,
+    "encounterRadius": 3.25,
+    "seed": 11,
+    "intro": {
+      "approachLine": 1.55,
+      "monkey": 2.4,
+      "close": 4.15,
+      "startle": 6.05,
+      "leap": 6.4,
+      "prompt": 7.2
+    },
+    "palette": {
+      "skyTop": "#3aa0e6",
+      "skyMid": "#7ecbf2",
+      "skyHorizon": "#e7f6ff",
+      "fog": "#d4eef8",
+      "leaf": "#2f8a34",
+      "leafDeep": "#1d6428",
+      "trunkPale": "#f3eee4",
+      "trunkBrown": "#8a5a32",
+      "path": "#e4c99a",
+      "pathEdge": "#c9a97a",
+      "ground": "#6d9846",
+      "sun": "#fff1d2",
+      "accent": "#e09a2a"
+    },
+    "lines": {
+      "heavy": "……头好沉。光太亮了。",
+      "coming": "有什么过来了。",
+      "monkey": "猴子……？",
+      "fled": "吓跑了。",
+      "where": "这里是哪儿？一个人都没有。",
+      "softLegs": "腿还发软。先沿着这条路走看看。",
+      "thick": "林子太密了，还是沿路走。",
+      "log": "倒木挡住了去路。"
+    },
+    "encounters": [
+      { "id": "bird", "kind": "bird", "z": 7.2, "x": -1.55, "y": 2.35, "yaw": 0.85, "radius": 3.8, "line": "从没见过喙这么长的鸟。" },
+      { "id": "hopper", "kind": "hopper", "z": 9.5, "x": 1.45, "y": 0, "yaw": 2.7, "radius": 3.15, "line": "这虫子也太大了。" },
+      { "id": "rodent", "kind": "rodent", "z": 12.6, "x": -0.95, "y": 0, "yaw": 2.4, "radius": 3.2, "line": "沙地上还卧着一只斑纹的大家伙。" },
+      { "id": "tortoise", "kind": "tortoise", "z": 15.5, "x": 0.35, "y": 0, "yaw": 2.2, "radius": 3.05, "line": "路中间趴着一只大龟。" },
+      { "id": "striped", "kind": "striped", "z": 17.9, "x": 1.7, "y": 3.15, "yaw": -1.35, "radius": 3.85, "line": "那条纹，不太像普通的松鼠。" },
+      { "id": "monkey-tree", "kind": "monkey", "z": 20.1, "x": -2.15, "y": 2.7, "yaw": 2.05, "radius": 4.05, "line": "它还蹲在树上，看着这边。" }
+    ]
+  }
+}

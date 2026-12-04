@@ -1,0 +1,17 @@
+{
+  "name": "jungle-path",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "刚醒来的丛林小路 — 第一人称风格化热带小路，DSH Game Studio 项目格式",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2"
+  }
+}

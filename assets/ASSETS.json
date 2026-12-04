@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "assets": {
+    "monkey": {
+      "slot": "monkey",
+      "file": "assets/monkey.svg",
+      "source": "edited",
+      "appliedAt": "2026-12-04T14:00:00.000Z",
+      "license": "Original illustration drawn for this project. Not taken from any manga or published character."
+    },
+    "bird": {
+      "slot": "bird",
+      "file": "assets/bird.svg",
+      "source": "edited",
+      "appliedAt": "2026-12-04T14:00:00.000Z",
+      "license": "Original illustration drawn for this project. Not taken from any manga or published character."
+    },
+    "tortoise": {
+      "slot": "tortoise",
+      "file": "assets/tortoise.svg",
+      "source": "edited",
+      "appliedAt": "2026-12-04T14:00:00.000Z",
+      "license": "Original illustration drawn for this project. Not taken from any manga or published character."
+    },
+    "hopper": {
+      "slot": "hopper",
+      "file": "assets/hopper.svg",
+      "source": "edited",
+      "appliedAt": "2026-12-04T14:00:00.000Z",
+      "license": "Original illustration drawn for this project. Not taken from any manga or published character."
+    },
+    "striped": {
+      "slot": "striped",
+      "file": "assets/striped.svg",
+      "source": "edited",
+      "appliedAt": "2026-12-04T14:00:00.000Z",
+      "license": "Original illustration drawn for this project. Not taken from any manga or published character."
+    },
+    "rodent": {
+      "slot": "rodent",
+      "file": "assets/rodent.svg",
+      "source": "edited",
+      "appliedAt": "2026-12-04T14:00:00.000Z",
+      "license": "Original illustration drawn for this project. Not taken from any manga or published character."
+    }
+  }
+}
