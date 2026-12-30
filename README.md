@@ -1,6 +1,8 @@
-# 刚醒来的丛林小路
+# 逃离伊甸园 · 岛上微缩
 
-在线游玩：[刚醒来的丛林小路](https://kennyzhu2013.github.io/jungle-path-dsh/)。
+当前线上页面已换成第一卷的岛上微缩沙盘：[GitHub Pages](https://kennyzhu2013.github.io/jungle-path-dsh/)。打开后从斜上方看整座岛，可拖动旋转、滚轮缩放，点击地标会飞近并显示说明。
+
+下面保留的是原先「刚醒来的丛林小路」的说明。那一版的源码仍在本仓库，但线上页面已经不是它。
 
 第一人称、色彩饱满的热带小路。人躺在林地上醒来，看见被蕉叶和棕榈框住的天空；一只猴子凑近，又吓得跃走；站起来之后，沿一条浅色沙土路走下去。路上会遇见长喙的鸟、过大的蝗虫、斑纹的鼠、陆龟、挂在枝上的条纹小兽，以及后来蹲在树上的那只猴子。路的尽头是一根倒下的树干。
 
@@ -76,4 +78,4 @@ npm start
 
 - 不导出微信小游戏。
 - 不包含体素版本。
-- 可玩版本发布在 [GitHub Pages](https://kennyzhu2013.github.io/jungle-path-dsh/)。源码在本仓库；原先的 Vercel 版（jungle-path.vercel.app）没有被覆盖。
+- 当前可玩页面是岛上微缩沙盘，发布在 [GitHub Pages](https://kennyzhu2013.github.io/jungle-path-dsh/) 和 [Vercel](https://jungle-path.vercel.app/)。原先「刚醒来的丛林小路」的源码仍留在本仓库。
